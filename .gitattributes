@@ -18,3 +18,6 @@
 # asset-resolver-guard's native-read + at-rest arms read these on CI). .pex fixtures are already
 # auto-detected as binary by git; pin .bsa explicitly so no autocrlf pass can corrupt one.
 *.bsa binary
+
+# Shell scripts are executed by bash (WSL); keep LF in the working tree.
+*.sh text eol=lf
